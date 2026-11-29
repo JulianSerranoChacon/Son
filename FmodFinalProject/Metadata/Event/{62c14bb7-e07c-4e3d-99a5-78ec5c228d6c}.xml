@@ -5,7 +5,7 @@
 			<value>Cascada</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{78bab51a-2f9b-436f-9f3d-0712fa78fbb1}</destination>
@@ -278,6 +278,7 @@
 	<object class="MixerBusEffectChain" id="{e3079302-7a87-4a5f-a58d-ef94d65f19ca}">
 		<relationship name="effects">
 			<destination>{225ed60b-79f6-4324-8470-d009de3988d6}</destination>
+			<destination>{3c567967-3630-4be0-ad90-e52850607ed7}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{d86d82cb-7910-46a8-9c01-78b62571e488}" />
@@ -339,6 +340,20 @@
 	</object>
 	<object class="MixerBusPanner" id="{755c6e74-93cf-46e0-99c5-d28af9737b5f}" />
 	<object class="MixerBusFader" id="{225ed60b-79f6-4324-8470-d009de3988d6}" />
+	<object class="SpatialiserEffect" id="{3c567967-3630-4be0-ad90-e52850607ed7}">
+		<property name="distanceRolloffType">
+			<value>4</value>
+		</property>
+		<property name="minimumDistance">
+			<value>0</value>
+		</property>
+		<property name="maximumDistance">
+			<value>25</value>
+		</property>
+		<property name="overrideRange">
+			<value>true</value>
+		</property>
+	</object>
 	<object class="AutomationCurve" id="{61c13df0-ce65-4093-a884-deb451c03d2c}">
 		<relationship name="parameter">
 			<destination>{ec4548dc-def5-4afe-98d0-206c1ac85240}</destination>
