@@ -15462,7 +15462,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: b8ac35c15ffcd36438290dbe40514c62, type: 2}
+  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15522,7 +15522,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 362cab7f9bab2984b836ae079bf909c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
-  speed: 0
 --- !u!54 &1916565676
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -15562,7 +15561,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94f46d5c7ba20e4c88c48b19b648019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
-  speed: 0
 --- !u!136 &1916565678
 CapsuleCollider:
   m_ObjectHideFlags: 0
