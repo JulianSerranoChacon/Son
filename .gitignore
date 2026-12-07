@@ -38,3 +38,4 @@ mono_crash.*
 /Practca3/My project/.vs
 *.bin
 *.slnx
+/SON_Final/.vscode
