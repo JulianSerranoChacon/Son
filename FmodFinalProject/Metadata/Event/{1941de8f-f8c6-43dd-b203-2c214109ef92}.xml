@@ -58,7 +58,7 @@
 			<destination>{8bd28134-f422-496b-afdb-a64274ae9408}</destination>
 		</relationship>
 		<relationship name="output">
-			<destination>{594507e0-dcc2-4957-9e05-b9f890fea7a4}</destination>
+			<destination>{806069ee-d9ac-457a-b580-866695e749f8}</destination>
 		</relationship>
 	</object>
 	<object class="EventAutomatableProperties" id="{e38b4978-434b-4555-8a62-f8d861fd82ec}" />
@@ -427,6 +427,7 @@
 	</object>
 	<object class="MixerBusEffectChain" id="{8d1beca7-e5ff-41be-9416-1a07ebe66124}">
 		<relationship name="effects">
+			<destination>{b68a5a6d-89ea-4184-8ea7-867a963d8931}</destination>
 			<destination>{a1297c1f-48a2-491c-9a41-04a3541e0260}</destination>
 		</relationship>
 	</object>
@@ -793,6 +794,11 @@
 			<destination>{b73562af-b7bf-434f-bc70-15b32273a76d}</destination>
 		</relationship>
 	</object>
+	<object class="PluginEffect" id="{b68a5a6d-89ea-4184-8ea7-867a963d8931}">
+		<relationship name="plugin">
+			<destination>{0608f060-67b7-44c1-ba7a-c063bbb00d10}</destination>
+		</relationship>
+	</object>
 	<object class="MixerBusFader" id="{a1297c1f-48a2-491c-9a41-04a3541e0260}" />
 	<object class="RandomizerModulator" id="{07b622d7-c574-44f8-9dda-5a6654ff14a9}">
 		<property name="nameOfPropertyBeingModulated">
@@ -851,4 +857,146 @@
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{329b6446-f6a4-4988-b951-1f55c33b3534}" />
+	<object class="Plugin" id="{0608f060-67b7-44c1-ba7a-c063bbb00d10}">
+		<property name="identifier">
+			<value>Resonance Audio Source</value>
+		</property>
+		<relationship name="pluginParameters">
+			<destination>{e974ac43-6269-46f7-8cfd-17e9354e1277}</destination>
+			<destination>{3937beae-41de-41be-9c0a-391b5649f439}</destination>
+			<destination>{421e2f70-71ed-4b20-a142-f0a06878c4ff}</destination>
+			<destination>{9b3571cb-0ec2-43e2-81b8-07980775631b}</destination>
+			<destination>{730e6e97-07cb-4fc3-ad25-22a23b8273a7}</destination>
+			<destination>{64e9bf6e-628a-426c-a428-8828b132a110}</destination>
+			<destination>{7eb44473-4bea-44bd-916b-a6ac1544bdd4}</destination>
+			<destination>{6ae2873e-f845-4080-b3e5-d8ee3f607261}</destination>
+			<destination>{909e29b6-7147-4861-b6ed-ce10f64f3d52}</destination>
+			<destination>{52190c97-6f83-409a-b30b-25900a236a70}</destination>
+			<destination>{2a24a891-05bb-40ba-9134-3f99100120ab}</destination>
+			<destination>{bdc6c335-cc2e-4e52-a6a1-cafd592a11c6}</destination>
+		</relationship>
+	</object>
+	<object class="FloatPluginParameter" id="{e974ac43-6269-46f7-8cfd-17e9354e1277}">
+		<property name="name">
+			<value>Gain</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,-80.000000)(1.000000,24.000000)}</value>
+		</property>
+	</object>
+	<object class="FloatPluginParameter" id="{3937beae-41de-41be-9c0a-391b5649f439}">
+		<property name="name">
+			<value>Spread</value>
+		</property>
+		<property name="value">
+			<value>9.99999975e-06</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,0.000000)(1.000000,360.000000)}</value>
+		</property>
+	</object>
+	<object class="IntPluginParameter" id="{421e2f70-71ed-4b20-a142-f0a06878c4ff}">
+		<property name="name">
+			<value>Dist Rolloff</value>
+		</property>
+		<property name="value">
+			<value>2</value>
+		</property>
+		<property name="minimumValue">
+			<value>0</value>
+		</property>
+		<property name="maximumValue">
+			<value>4</value>
+		</property>
+	</object>
+	<object class="FloatPluginParameter" id="{9b3571cb-0ec2-43e2-81b8-07980775631b}">
+		<property name="name">
+			<value>Occlusion</value>
+		</property>
+		<property name="value">
+			<value>9.99999997e-07</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,0.000000)(1.000000,10.000000)}</value>
+		</property>
+	</object>
+	<object class="FloatPluginParameter" id="{730e6e97-07cb-4fc3-ad25-22a23b8273a7}">
+		<property name="name">
+			<value>Directivity</value>
+		</property>
+		<property name="value">
+			<value>9.99999975e-06</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,0.000000)(1.000000,1.000000)}</value>
+		</property>
+	</object>
+	<object class="FloatPluginParameter" id="{64e9bf6e-628a-426c-a428-8828b132a110}">
+		<property name="name">
+			<value>Dir Sharpness</value>
+		</property>
+		<property name="value">
+			<value>1.00001001</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,1.000000)(1.000000,2.000000)(2.000000,5.000000)(3.000000,10.000000)}</value>
+		</property>
+	</object>
+	<object class="DataPluginParameter" id="{7eb44473-4bea-44bd-916b-a6ac1544bdd4}">
+		<property name="name">
+			<value>Attenuation Ran</value>
+		</property>
+		<property name="value" />
+		<property name="dataType">
+			<value>-6</value>
+		</property>
+	</object>
+	<object class="DataPluginParameter" id="{6ae2873e-f845-4080-b3e5-d8ee3f607261}">
+		<property name="name">
+			<value>3D Attributes</value>
+		</property>
+		<property name="value" />
+		<property name="dataType">
+			<value>-2</value>
+		</property>
+	</object>
+	<object class="BoolPluginParameter" id="{909e29b6-7147-4861-b6ed-ce10f64f3d52}">
+		<property name="name">
+			<value>Bypass Room</value>
+		</property>
+		<property name="value">
+			<value>false</value>
+		</property>
+	</object>
+	<object class="BoolPluginParameter" id="{52190c97-6f83-409a-b30b-25900a236a70}">
+		<property name="name">
+			<value>Near-Field FX</value>
+		</property>
+		<property name="value">
+			<value>false</value>
+		</property>
+	</object>
+	<object class="FloatPluginParameter" id="{2a24a891-05bb-40ba-9134-3f99100120ab}">
+		<property name="name">
+			<value>Near-Field Gain</value>
+		</property>
+		<property name="value">
+			<value>1.00001001</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,0.000000)(1.000000,9.000000)}</value>
+		</property>
+	</object>
+	<object class="DataPluginParameter" id="{bdc6c335-cc2e-4e52-a6a1-cafd592a11c6}">
+		<property name="name">
+			<value>Overall Gain</value>
+		</property>
+		<property name="value" />
+		<property name="dataType">
+			<value>-1</value>
+		</property>
+	</object>
 </objects>

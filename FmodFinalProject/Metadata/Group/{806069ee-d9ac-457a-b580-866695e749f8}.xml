@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="MixerGroup" id="{806069ee-d9ac-457a-b580-866695e749f8}">
+		<property name="name">
+			<value>spatialized</value>
+		</property>
+		<relationship name="effectChain">
+			<destination>{09ff9348-9523-45a1-aac9-2b7902526bb8}</destination>
+		</relationship>
+		<relationship name="panner">
+			<destination>{a5d0b49a-d8bd-49ed-82f5-53e3830e93f4}</destination>
+		</relationship>
+		<relationship name="output">
+			<destination>{594507e0-dcc2-4957-9e05-b9f890fea7a4}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusEffectChain" id="{09ff9348-9523-45a1-aac9-2b7902526bb8}">
+		<relationship name="effects">
+			<destination>{9b80ccbf-ea86-4dd1-82ea-a05e9e21d4be}</destination>
+			<destination>{fc3b267c-f76d-423f-8c95-2aed5eaf189f}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusPanner" id="{a5d0b49a-d8bd-49ed-82f5-53e3830e93f4}" />
+	<object class="PluginEffect" id="{9b80ccbf-ea86-4dd1-82ea-a05e9e21d4be}">
+		<relationship name="plugin">
+			<destination>{c57ff508-d6bc-46c3-8bf6-8fe02574a531}</destination>
+		</relationship>
+	</object>
+	<object class="MixerBusFader" id="{fc3b267c-f76d-423f-8c95-2aed5eaf189f}" />
+	<object class="Plugin" id="{c57ff508-d6bc-46c3-8bf6-8fe02574a531}">
+		<property name="identifier">
+			<value>Resonance Audio Listener</value>
+		</property>
+		<relationship name="pluginParameters">
+			<destination>{a4ab30d5-89f1-49c9-9fbe-dc2da323c9f5}</destination>
+			<destination>{c236d862-73b5-4871-b0cc-6561ab1765d0}</destination>
+		</relationship>
+	</object>
+	<object class="FloatPluginParameter" id="{a4ab30d5-89f1-49c9-9fbe-dc2da323c9f5}">
+		<property name="name">
+			<value>Gain</value>
+		</property>
+		<property name="value">
+			<value>-9.99999975e-06</value>
+		</property>
+		<property name="curve">
+			<value>{(0.000000,-80.000000)(1.000000,0.000000)}</value>
+		</property>
+	</object>
+	<object class="DataPluginParameter" id="{c236d862-73b5-4871-b0cc-6561ab1765d0}">
+		<property name="name">
+			<value>Room Properties</value>
+		</property>
+		<property name="value" />
+		<property name="dataType">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
