@@ -20738,10 +20738,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 362cab7f9bab2984b836ae079bf909c7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
-  stepParam: 0
-  initialSpeed: 0
-  midSpeedBoost: 0
-  highSpeedBoost: 0
 --- !u!54 &1916565676
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -20781,10 +20777,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f94f46d5c7ba20e4c88c48b19b648019, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
-  stepParam: 0
-  initialSpeed: 0
-  midSpeedBoost: 0
-  highSpeedBoost: 0
 --- !u!136 &1916565678
 CapsuleCollider:
   m_ObjectHideFlags: 0
@@ -20822,7 +20814,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
   stepParam: 0
   initialSpeed: 20
-  midSpeedBoost: 5
+  midSpeedBoost: 10
   highSpeedBoost: 20
 --- !u!114 &1916565680
 MonoBehaviour:
