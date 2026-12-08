@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{2ec26fb2-ca9a-411c-9cb5-64afe30cd4ff}">
+		<property name="assetPath">
+			<value>step_dirt3.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.66176870748299321</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{4ac82183-f555-43ac-9834-22f764642fa4}</destination>
+		</relationship>
+	</object>
+</objects>
