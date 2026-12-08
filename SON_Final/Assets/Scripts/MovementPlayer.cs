@@ -8,7 +8,13 @@ public class MovementPlayer : MonoBehaviour
 
     FMODUnity.StudioEventEmitter steps;
 
-    public float speed;
+    private float speed;
+
+    public float initialSpeed;
+
+    public float midSpeedBoost;
+
+    public float highSpeedBoost;
 
     private bool moving;
 
@@ -48,6 +54,32 @@ public class MovementPlayer : MonoBehaviour
         {
             mBod.MovePosition(mTrans.position + mTrans.right * speed * Time.deltaTime);
             moving = true;
+        }
+
+        if(Input.GetKey(KeyCode.LeftShift))
+        {
+            if(speed != initialSpeed + midSpeedBoost)
+            {
+                speed = initialSpeed + midSpeedBoost;
+                steps.SetParameter("stepsVel",1);
+            }
+            
+        }
+        else if (Input.GetKey(KeyCode.RightShift))
+        {
+            if(speed != initialSpeed + highSpeedBoost)
+            {
+                speed = initialSpeed + highSpeedBoost;
+                steps.SetParameter("stepsVel",2);
+            } 
+        }
+        else
+        {
+            if(speed != initialSpeed)
+            {
+                speed = initialSpeed;
+                steps.SetParameter("stepsVel",0);
+            }
         }
 
         if (Input.GetKey(KeyCode.LeftArrow))
