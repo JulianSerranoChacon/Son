@@ -56,7 +56,11 @@
 			<destination>{594507e0-dcc2-4957-9e05-b9f890fea7a4}</destination>
 		</relationship>
 	</object>
-	<object class="EventAutomatableProperties" id="{64a66fa0-a03a-4fe1-9edd-d63faca22069}" />
+	<object class="EventAutomatableProperties" id="{64a66fa0-a03a-4fe1-9edd-d63faca22069}">
+		<property name="minimumDistance">
+			<value>15</value>
+		</property>
+	</object>
 	<object class="MarkerTrack" id="{07381318-93aa-4919-aafb-97aa3f955a30}" />
 	<object class="GroupTrack" id="{564e7b84-535e-4a3c-b4a8-b77a44226292}">
 		<relationship name="modules">
@@ -75,6 +79,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerMaster" id="{156f0069-e559-41f4-9f85-2b91a8247c94}">
+		<property name="volume">
+			<value>-10</value>
+		</property>
 		<relationship name="effectChain">
 			<destination>{4cfe4cfb-2cfa-4587-b37a-e27e4485c431}</destination>
 		</relationship>
@@ -142,6 +149,13 @@
 	</object>
 	<object class="MixerBusPanner" id="{7adc8a14-7d96-405d-ac13-7e60cce14fe3}" />
 	<object class="MixerBusFader" id="{ef1e1b8a-1b06-4cb3-a370-09c092a8fcd5}" />
-	<object class="SpatialiserEffect" id="{905c79e4-01cb-4fb4-9710-a4e7efc16ebf}" />
+	<object class="SpatialiserEffect" id="{905c79e4-01cb-4fb4-9710-a4e7efc16ebf}">
+		<property name="extentMode">
+			<value>1</value>
+		</property>
+		<property name="minimumExtent">
+			<value>360</value>
+		</property>
+	</object>
 	<object class="MixerBusFader" id="{77690a5b-aa17-4981-a5da-1f8f1705c9ce}" />
 </objects>
