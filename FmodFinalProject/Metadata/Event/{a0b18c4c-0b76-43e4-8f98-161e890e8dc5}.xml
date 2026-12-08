@@ -5,7 +5,7 @@
 			<value>ForestMusic</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{78bab51a-2f9b-436f-9f3d-0712fa78fbb1}</destination>
@@ -130,6 +130,7 @@
 	<object class="MixerBusEffectChain" id="{4cfe4cfb-2cfa-4587-b37a-e27e4485c431}">
 		<relationship name="effects">
 			<destination>{ef1e1b8a-1b06-4cb3-a370-09c092a8fcd5}</destination>
+			<destination>{905c79e4-01cb-4fb4-9710-a4e7efc16ebf}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{bce524dc-1619-4440-91c8-816bf088bcf4}" />
@@ -141,5 +142,6 @@
 	</object>
 	<object class="MixerBusPanner" id="{7adc8a14-7d96-405d-ac13-7e60cce14fe3}" />
 	<object class="MixerBusFader" id="{ef1e1b8a-1b06-4cb3-a370-09c092a8fcd5}" />
+	<object class="SpatialiserEffect" id="{905c79e4-01cb-4fb4-9710-a4e7efc16ebf}" />
 	<object class="MixerBusFader" id="{77690a5b-aa17-4981-a5da-1f8f1705c9ce}" />
 </objects>

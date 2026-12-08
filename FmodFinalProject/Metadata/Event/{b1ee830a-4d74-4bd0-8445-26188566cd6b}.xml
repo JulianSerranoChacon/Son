@@ -5,7 +5,7 @@
 			<value>JungleMusic</value>
 		</property>
 		<property name="outputFormat">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<relationship name="folder">
 			<destination>{78bab51a-2f9b-436f-9f3d-0712fa78fbb1}</destination>
@@ -165,6 +165,7 @@
 	<object class="MixerBusEffectChain" id="{7a7866e1-ad22-41e2-a5ed-aca4fff03960}">
 		<relationship name="effects">
 			<destination>{4438fed1-b7c9-44e1-a658-3488b1753c2e}</destination>
+			<destination>{2a46a415-7ccc-4dc9-ac38-4b70891d8254}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{fc29fac0-398e-43b0-9967-ec3fadf564c7}" />
@@ -209,6 +210,7 @@
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{4438fed1-b7c9-44e1-a658-3488b1753c2e}" />
+	<object class="SpatialiserEffect" id="{2a46a415-7ccc-4dc9-ac38-4b70891d8254}" />
 	<object class="AutomationPoint" id="{0571ddb0-668c-49af-ba52-74856327282b}">
 		<property name="position">
 			<value>0</value>
