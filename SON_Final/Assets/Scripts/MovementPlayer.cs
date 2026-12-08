@@ -8,6 +8,9 @@ public class MovementPlayer : MonoBehaviour
 
     FMODUnity.StudioEventEmitter steps;
 
+    [SerializeField]
+    private int stepParam;
+
     private float speed;
 
     public float initialSpeed;
@@ -100,6 +103,16 @@ public class MovementPlayer : MonoBehaviour
             steps.Stop();
 
         if (!steps.IsPlaying() && moving)
+        {
             steps.Play();
+            steps.SetParameter("Surface", stepParam);
+        }
+
+    }
+
+    public void changeStepParam(int nstep)
+    {
+        stepParam = nstep;
+        steps.SetParameter("Surface", stepParam);
     }
 }
