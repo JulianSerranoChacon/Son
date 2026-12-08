@@ -213,6 +213,11 @@
 			<destination>{8beb8115-8247-4a93-8539-41fc4ec07fa7}</destination>
 			<destination>{15226cd3-20ae-4a94-ab98-68d3808c3361}</destination>
 		</relationship>
+		<relationship name="playPercentages">
+			<destination>{e1e18f66-981b-451c-a809-d70dc3f56749}</destination>
+			<destination>{21e9ddf7-e0cd-412a-94e6-07f5bcf8bd1b}</destination>
+			<destination>{7a8df3a7-dd25-4227-88dc-f80c96dc2c51}</destination>
+		</relationship>
 	</object>
 	<object class="MixerBusEffectChain" id="{dc77a8a6-7b99-4104-99d2-91e675a5d72f}">
 		<relationship name="effects">
@@ -277,6 +282,30 @@
 	<object class="SingleSound" id="{15226cd3-20ae-4a94-ab98-68d3808c3361}">
 		<relationship name="audioFile">
 			<destination>{23dcf4ac-75cf-414c-8fb7-a5d9a2f2a951}</destination>
+		</relationship>
+	</object>
+	<object class="PlayPercentage" id="{e1e18f66-981b-451c-a809-d70dc3f56749}">
+		<property name="percentage">
+			<value>15.5</value>
+		</property>
+		<relationship name="sound">
+			<destination>{75c04538-184d-48df-b22d-897109f14257}</destination>
+		</relationship>
+	</object>
+	<object class="PlayPercentage" id="{21e9ddf7-e0cd-412a-94e6-07f5bcf8bd1b}">
+		<property name="percentage">
+			<value>16</value>
+		</property>
+		<relationship name="sound">
+			<destination>{8beb8115-8247-4a93-8539-41fc4ec07fa7}</destination>
+		</relationship>
+	</object>
+	<object class="PlayPercentage" id="{7a8df3a7-dd25-4227-88dc-f80c96dc2c51}">
+		<property name="percentage">
+			<value>13</value>
+		</property>
+		<relationship name="sound">
+			<destination>{15226cd3-20ae-4a94-ab98-68d3808c3361}</destination>
 		</relationship>
 	</object>
 	<object class="MixerBusFader" id="{c362e5a9-1c99-4964-9ca1-1f4a151f924c}" />
